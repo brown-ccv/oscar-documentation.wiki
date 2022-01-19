@@ -11,5 +11,6 @@ The documentation sprint will be a monthly working meeting with fixed schedules.
 * Monthly sprints will consist of the following tasks that the participants can choose to work on
   * Review any Pull Requests for documentation updates made by someone else
   * Add/modify card on the github repo for documentation and add new tasks
+  * Work on a specific issue during the sprint
 
 
