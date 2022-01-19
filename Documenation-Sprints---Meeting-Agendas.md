@@ -1,3 +1,11 @@
+## Agenda 01/19/2022
+## Goals
+* Review the issues and assign
+* Decide on gitbook/github workflow
+
+## Action items
+
+
 ## Agenda 11/22/2021
 ### Action items
 #### Goals
@@ -18,8 +26,3 @@
  * Review PRs
  * Update content
  * Add/modify cards -- add new todos 
-
-January 2022
-Approach
-Gitbook branches with PR 
-
